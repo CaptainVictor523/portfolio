@@ -4,7 +4,7 @@ A modern, responsive portfolio website built with React, Vite, Tailwind CSS, and
 
 ## Features
 
-- 🎨 **Modern Design**: Clean, bright design with blockchain and AI-inspired animations 
+- 🎨 **Modern Design**: Clean, bright design with blockchain and AI-inspired animations
 - 📱 **Fully Responsive**: Works seamlessly on desktop, tablet, and mobile devices
 - ✨ **Smooth Animations**: Powered by Framer Motion for engaging user experience
 - 🚀 **Fast Performance**: Built with Vite for optimal build times and hot module replacement
